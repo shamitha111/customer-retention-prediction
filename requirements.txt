@@ -1,0 +1,5 @@
+scikit-learn
+flask
+beautifulsoup4
+pandas
+numpy
